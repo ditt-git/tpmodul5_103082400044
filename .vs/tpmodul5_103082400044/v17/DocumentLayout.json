@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "\\\\Mac\\Home\\Downloads\\tpmodul5_103082400044\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CE475ACC-3E1E-46FC-845E-F83C616B25B2}|tpmodul5_103082400044\\tpmodul5_103082400044.csproj|\\\\mac\\home\\downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CE475ACC-3E1E-46FC-845E-F83C616B25B2}|tpmodul5_103082400044\\tpmodul5_103082400044.csproj|\\\\mac\\home\\downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\tp5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +18,11 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\Program.cs",
-              "RelativeDocumentMoniker": "tpmodul5_103082400044\\Program.cs",
-              "ToolTip": "\\\\Mac\\Home\\Downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\Program.cs",
-              "RelativeToolTip": "tpmodul5_103082400044\\Program.cs",
+              "Title": "tp5.cs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\tp5.cs",
+              "RelativeDocumentMoniker": "tpmodul5_103082400044\\tp5.cs",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\tp5.cs",
+              "RelativeToolTip": "tpmodul5_103082400044\\tp5.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-29T16:48:18.11Z",
