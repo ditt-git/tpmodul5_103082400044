@@ -14,7 +14,7 @@
             return printNama;
         }
     }
-    class Program
+    class tp5
     {
         static void Main(String[] args)
         {

@@ -18,14 +18,23 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+<<<<<<< HEAD
               "Title": "tp5.cs",
               "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\tp5.cs",
               "RelativeDocumentMoniker": "tpmodul5_103082400044\\tp5.cs",
               "ToolTip": "\\\\Mac\\Home\\Downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\tp5.cs",
               "RelativeToolTip": "tpmodul5_103082400044\\tp5.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+=======
+              "Title": "Program.cs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\Program.cs",
+              "RelativeDocumentMoniker": "tpmodul5_103082400044\\Program.cs",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\tpmodul5_103082400044\\tpmodul5_103082400044\\Program.cs",
+              "RelativeToolTip": "tpmodul5_103082400044\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAaAAAAAAAAAA==",
+>>>>>>> generic-class
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T16:48:18.11Z",
+              "WhenOpened": "2026-03-29T17:19:40.627Z",
               "EditorCaption": ""
             }
           ]
